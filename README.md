@@ -36,20 +36,37 @@
 3. Открывай папку DesktopGooseRust v0.xx(в будущем и v1.xx)
 4. Запусти `goose.exe`.
 
-## 🛠️ Создание модов (C++ Template)
+### C++ (`GooseModTemplates/cpp-mod`)
 
-В репозитории есть готовый шаблон для написания модов на C++ (`GooseModTemplates/cpp-mod`):
+Рекомендуется использовать **Visual Studio 2022** (или CMake из состава VS).
 
 ```bash
 cd GooseModTemplates/cpp-mod
 mkdir build && cd build
-cmake ..
-cmake --build . --config Release
-```
 
-После сборки скопируй полученную `.dll` в папку `mods/` рядом с программой.
+# Сборка в Debug (для тестов)
+cmake ..
+cmake --build . --config Debug
+
+# Сборка в Release (оптимизированная версия для игры)
+cmake --build . --config Release
+
 
 ---
+
+### Только Rust
+
+```markdown
+### Rust (`GooseModTemplates/rust-mod`)
+
+```bash
+cd GooseModTemplates/rust-mod
+
+# Сборка в Debug (для тестов, компилируется быстрее)
+cargo build
+
+# Сборка в Release (оптимизированная версия для игры)
+cargo build --release
 
 ## 📜 Лицензия
 
