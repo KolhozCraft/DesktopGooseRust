@@ -57,7 +57,6 @@ cmake --build . --config Release
 
 ### Только Rust
 
-```markdown
 ### Rust (`GooseModTemplates/rust-mod`)
 
 ```bash
