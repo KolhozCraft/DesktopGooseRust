@@ -51,6 +51,7 @@ cmake --build . --config Debug
 # Сборка в Release (оптимизированная версия для игры)
 cmake --build . --config Release
 
+```
 
 ---
 
@@ -67,6 +68,8 @@ cargo build
 
 # Сборка в Release (оптимизированная версия для игры)
 cargo build --release
+
+```
 
 ## 📜 Лицензия
 
