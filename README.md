@@ -55,8 +55,6 @@ cmake --build . --config Release
 
 ---
 
-### Только Rust
-
 ### Rust (`GooseModTemplates/rust-mod`)
 
 ```bash
