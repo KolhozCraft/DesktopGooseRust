@@ -1,0 +1,15 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="vs/goose.vcxproj" Id="6f1a2b10-0003-4c3d-9a11-0000000000a3">
+    <BuildDependency Project="vs/goose-core.vcxproj" />
+  </Project>
+  <Folder Name="/Rust/">
+    <Project Path="vs/goose-core.vcxproj" Id="6f1a2b10-0001-4c3d-9a11-0000000000a1" />
+  </Folder>
+  <Folder Name="/Mods/">
+    <Project Path="vs/mod-example-hat.vcxproj" Id="6f1a2b10-0002-4c3d-9a11-0000000000a2" />
+    <Project Path="vs/mod-example-bowtie.vcxproj" Id="6f1a2b10-0004-4c3d-9a11-0000000000a4" />
+  </Folder>
+</Solution>

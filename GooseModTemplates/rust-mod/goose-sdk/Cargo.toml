@@ -1,0 +1,8 @@
+[package]
+name = "goose-sdk"
+version = "0.1.0"
+edition = "2021"
+description = "C-ABI types shared by the goose core and goose mods (.dll)"
+
+[lib]
+name = "goose_sdk"

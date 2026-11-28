@@ -1,0 +1,11 @@
+[package]
+name = "goose-core"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "goose_core"
+crate-type = ["staticlib", "rlib"]
+
+[dependencies]
+goose-sdk = { path = "../goose-sdk" }

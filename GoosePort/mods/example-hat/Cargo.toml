@@ -1,0 +1,11 @@
+[package]
+name = "example-hat"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "example_hat"
+crate-type = ["cdylib"]
+
+[dependencies]
+goose-sdk = { path = "../../goose-sdk" }

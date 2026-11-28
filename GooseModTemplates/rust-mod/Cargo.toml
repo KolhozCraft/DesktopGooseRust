@@ -1,0 +1,18 @@
+[package]
+name = "my-mod"            # <- rename your mod here (and in export_mod! below)
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "my_mod"            # output file: my_mod.dll
+crate-type = ["cdylib"]
+
+[dependencies]
+goose-sdk = { path = "goose-sdk" }
+
+# keeps this folder standalone even if it is dropped inside another cargo workspace
+[workspace]
+
+[profile.release]
+opt-level = 3
+lto = "thin"
