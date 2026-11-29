@@ -1,0 +1,11 @@
+[package]
+name = "example-outfit"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "example_outfit"
+crate-type = ["cdylib"]
+
+[dependencies]
+goose-sdk = { path = "../../goose-sdk" }
